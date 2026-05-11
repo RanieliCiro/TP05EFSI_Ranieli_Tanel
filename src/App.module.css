@@ -1,0 +1,21 @@
+.contenedorPrincipal {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+}
+
+.tituloPrincipal {
+  text-align: center;
+  margin-bottom: 2.5rem;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  color: #ffffff;
+}
+
+.mensajeSinResultados {
+  text-align: center;
+  margin-top: 4rem;
+  font-size: 1rem;
+  color: #55556a;
+}

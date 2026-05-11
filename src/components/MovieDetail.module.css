@@ -1,0 +1,103 @@
+.contenedorDetalle {
+  background-color: #17171f;
+  padding: 2.5rem;
+  border-radius: 16px;
+  border: 1.5px solid #222233;
+}
+
+.botonVolver {
+  background-color: transparent;
+  color: #9d97ff;
+  border: 1.5px solid #6c63ff44;
+  padding: 0.5rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 2.5rem;
+  font-size: 0.9rem;
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.botonVolver:hover {
+  background-color: #6c63ff22;
+  border-color: #6c63ff;
+  color: #ffffff;
+}
+
+.contenidoDetalle {
+  display: flex;
+  gap: 3rem;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.posterDetalle {
+  width: 240px;
+  border-radius: 12px;
+  flex-shrink: 0;
+  border: 1.5px solid #222233;
+}
+
+.infoDetalle {
+  flex: 1;
+  min-width: 260px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.tituloDetalle {
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+  margin-bottom: 0.25rem;
+}
+
+.puntajeImdb {
+  display: inline-flex;
+  align-items: center;
+  background-color: #f5c51815;
+  color: #f5c518;
+  border: 1px solid #f5c51830;
+  padding: 0.3rem 0.9rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  align-self: flex-start;
+  margin-bottom: 0.5rem;
+}
+
+.filaDato {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.etiquetaDato {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #44445a;
+}
+
+.valorDato {
+  font-size: 0.92rem;
+  color: #ccccdd;
+  line-height: 1.5;
+}
+
+.separador {
+  border: none;
+  border-top: 1px solid #222233;
+  margin: 0.25rem 0;
+}
+
+.sinopsis {
+  font-size: 0.92rem;
+  color: #aaaabd;
+  line-height: 1.7;
+}

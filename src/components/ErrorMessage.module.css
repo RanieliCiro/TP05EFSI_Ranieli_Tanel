@@ -1,0 +1,14 @@
+.contenedorError {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ff4d4d0f;
+  border: 1px solid #ff4d4d33;
+  color: #ff6b6b;
+  padding: 1rem 2rem;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
