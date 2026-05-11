@@ -35,7 +35,7 @@ function App() {
       } else {
         setResultados([]);
       }
-    } catch (error) {
+    } catch (_error) {
       setMensajeError("Hubo un problema al conectarse con la API.");
       setResultados([]);
     } finally {
@@ -54,7 +54,7 @@ function App() {
       } else {
         setMensajeError("No se pudo obtener el detalle.");
       }
-    } catch (error) {
+    } catch (_error) {
       setMensajeError("Hubo un problema al obtener el detalle.");
     } finally {
       setEstaCargando(false);
